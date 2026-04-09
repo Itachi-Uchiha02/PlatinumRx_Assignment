@@ -1,9 +1,9 @@
 # PlatinumRx_Assignment
 
 
-#Python
+##Python
 
-#01 Time Convertor
+###01 Time Convertor
 
 def convert(minutes):
     return f"{minutes//60} hrs {minutes%60} minutes"
@@ -12,7 +12,7 @@ print(convert(200))
 print(convert(60))
 
 
-#02 Remove Duplicates
+###02 Remove Duplicates
 
 def remove_dup(s):
     res=""
@@ -66,3 +66,12 @@ FROM (
 ) t
 ORDER BY total_bill DESC
 LIMIT 1 OFFSET 1;
+
+
+
+
+
+##SpreadSheet Link
+
+
+https://docs.google.com/spreadsheets/d/11Q4BBHGQnQGWUNaDk6wWBGCVLdyG0KfP_3cgR9fAnak/edit?usp=sharing
